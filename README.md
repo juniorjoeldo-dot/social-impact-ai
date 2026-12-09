@@ -32,3 +32,23 @@ Protótipo inicial, sem métricas de adoção ou impacto verificadas. A integra�
 
 ## Licença
 MIT. Contribuições são bem-vindas.
+
+## Biblioteca Python v0.1.0
+
+Instale a partir de um clone do repositório:
+
+```bash
+python -m pip install .
+```
+
+```python
+from social_impact_ai import percentual, taxa_retencao
+print(percentual(80, 100))
+print(taxa_retencao(20, 15))
+```
+
+Use `social-impact calcular data/exemplo.json` para calcular indicadores. Para sugestões por IA, instale `python -m pip install '.[ai]'`, configure as variáveis de ambiente descritas acima e execute `social-impact sugerir "Objetivo social"`.
+
+Para testar, execute `python -m pip install -e .` e `python -m unittest discover -s tests`.
+
+A versão 0.1.0 está em preparação para distribuição; não há publicação confirmada no PyPI. Consulte [o guia de publicação](docs/publicacao.md) e [como contribuir](CONTRIBUTING.md).
