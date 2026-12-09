@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-impact-ai"
+version = "0.1.0"
+description = "Indicadores de monitoramento e avaliação de projetos sociais"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["openai>=1.66,<3"]
+
+[project.scripts]
+social-impact = "social_impact_ai.cli:main"
+
+[project.urls]
+Repository = "https://github.com/juniorjoeldo-dot/social-impact-ai"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["social_impact_ai*"]
